@@ -8,7 +8,7 @@
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=somny.somny" alt="visitor badge"/>
-  <img src="https://img.shields.io/badge/ 🎓 university-huit-red" alt="university: huit" />
+  <img src="https://img.shields.io/badge/ 🎓 university-huit-blue" alt="university: huit" />
   <img src="https://img.shields.io/badge/😭 hobby-japanese culture-green" alt="hobby: japanese culture" />
 
   <img src="https://img.shields.io/github/followers/zennomi?label=Follow&style=social" alt="GitHub followers" />
