@@ -27,6 +27,8 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=cs" height="60" alt="C# logo"  />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cs" height="60" alt="PHP logo"  />
+  <img width="12" />
 </div>
 
 ###
